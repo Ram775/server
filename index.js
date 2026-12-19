@@ -19,8 +19,8 @@ const allowedOrigins = [
   "http://localhost:5173",
   "http://127.0.0.1:5173",
   "https://shreeram.tail902341.ts.net",
-  "https://server-sdo6.vercel.app"
-  "https://client-chi-neon-92.vercel.app/"
+  "https://server-sdo6.vercel.app",
+  "https://client-chi-neon-92.vercel.app"
 ];
 
 app.use(
